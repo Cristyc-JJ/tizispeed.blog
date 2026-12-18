@@ -79,7 +79,12 @@ ${items
 
 if (fs.existsSync(distDir)) {
   fs.writeFileSync(path.join(distDir, 'rss.xml'), rss, 'utf8');
-  console.log(`Generated rss.xml with ${items.length} items.`);
+  fs.writeFileSync(path.join(docsDir, 'public', 'rss.xml'), rss, 'utf8');
+  const builtSitemap = path.join(distDir, 'sitemap.xml');
+  if (fs.existsSync(builtSitemap)) {
+    fs.copyFileSync(builtSitemap, path.join(docsDir, 'public', 'sitemap.xml'));
+  }
+  console.log(`Generated rss.xml (${items.length} items) and synced sitemap.xml to docs/public/.`);
 } else {
   console.error('dist directory not found:', distDir);
   process.exit(1);

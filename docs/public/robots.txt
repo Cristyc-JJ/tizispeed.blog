@@ -1,4 +1,14 @@
 User-agent: *
 Allow: /
+Disallow: /pagefind/
+
+User-agent: Googlebot
+Allow: /
+Disallow: /pagefind/
+
+User-agent: Bingbot
+Allow: /
+Disallow: /pagefind/
 
 Sitemap: https://tizispeed.blog/sitemap.xml
+Sitemap: https://tizispeed.blog/rss.xml
