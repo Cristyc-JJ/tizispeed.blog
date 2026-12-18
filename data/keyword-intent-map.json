@@ -1,0 +1,139 @@
+{
+  "schemaVersion": "1.0.0",
+  "updatedAt": "2026-12-18",
+  "searchDataStatus": "待验证（当前无 GSC / Bing Webmaster 后台导出数据，不虚构搜索量与关键词难度）",
+  "pages": [
+    {
+      "url": "/",
+      "h1": "2026-2027 梯子推荐榜：12 家主流梯子品牌评测、价格与线路对比",
+      "coreKeyword": "梯子推荐",
+      "secondaryKeywords": ["梯子推荐榜", "2026梯子推荐", "2027梯子推荐"],
+      "searchIntent": "综合对比导航与快速选购入口",
+      "targetUser": "寻找可靠中文梯子服务的初次或换线用户",
+      "uniqueValue": "12家品牌统一核验入口、前三名对比与按需求/用途决策表",
+      "topic": "全站首页",
+      "pillarPage": "/",
+      "relatedLinks": ["/ranking/", "/2026/", "/brands/edgenova", "/compare/", "/price/"]
+    },
+    {
+      "url": "/ranking/",
+      "h1": "梯子推荐榜：12 家主流品牌全面对比与核验档案",
+      "coreKeyword": "梯子推荐榜",
+      "secondaryKeywords": ["梯子排行榜", "12家机场对比"],
+      "searchIntent": "按线路筛选查看全部12家品牌参数",
+      "targetUser": "已有明确线路偏好、希望快速筛选对比的用户",
+      "uniqueValue": "商业序位与客观核验分离的12家完整筛选表",
+      "topic": "排行榜",
+      "pillarPage": "/ranking/",
+      "relatedLinks": ["/brands/edgenova", "/compare/all-12-brands", "/price/"]
+    },
+    {
+      "url": "/2026/",
+      "h1": "2026-2027 梯子推荐：年度选购专题与 12 家品牌排行榜",
+      "coreKeyword": "2026梯子推荐",
+      "secondaryKeywords": ["2027梯子推荐", "梯子选购决策树"],
+      "searchIntent": "了解2026-2027市场变化并按场景选型",
+      "targetUser": "需要年度宏观指南与场景决策树的读者",
+      "uniqueValue": "结合年度技术趋势、AI分流需求与12家榜单的决策总纲",
+      "topic": "年度专题",
+      "pillarPage": "/2026/",
+      "relatedLinks": ["/2027/", "/ranking/", "/knowledge/line-architecture-guide", "/beginner/"]
+    },
+    {
+      "url": "/2027/",
+      "h1": "2027 梯子推荐：新年度选购展望、协议演进与风险控制",
+      "coreKeyword": "2027梯子推荐",
+      "secondaryKeywords": ["Mihomo内核", "sing-box协议趋势"],
+      "searchIntent": "评估2027年协议演进与长期订阅风险",
+      "targetUser": "关注长期协议兼容性与低风险续费的用户",
+      "uniqueValue": "聚焦协议收敛、多入口调度与低价陷阱识别",
+      "topic": "年度专题",
+      "pillarPage": "/2026/",
+      "relatedLinks": ["/2026/", "/stable/", "/brands/edgenova"]
+    },
+    {
+      "url": "/knowledge/dns-vs-proxy-handshake",
+      "h1": "DNS 查询失败、TCP 连接建立失败与 TLS 握手失败有什么区别？",
+      "coreKeyword": "TLS握手失败与节点超时区别",
+      "secondaryKeywords": ["DNS查询失败", "TCP连接失败", "节点超时"],
+      "searchIntent": "排查连接失败具体发生在网络栈哪一阶段",
+      "targetUser": "遇到节点报错但不知如何定位原因的排障用户",
+      "uniqueValue": "按DNS→TCP→TLS三阶段拆解报错日志与对应修复动作",
+      "topic": "网络连接全过程",
+      "pillarPage": "/knowledge/",
+      "relatedLinks": ["/troubleshooting/node-timeout", "/troubleshooting/dns-and-split-issues", "/knowledge/latency-jitter-packet-loss"]
+    },
+    {
+      "url": "/knowledge/ipv4-ipv6-mtu-quic",
+      "h1": "IPv4/IPv6 双栈、MTU 不匹配与 QUIC/HTTP3 对代理连接的影响",
+      "coreKeyword": "IPv4与IPv6双栈代理兼容",
+      "secondaryKeywords": ["MTU不匹配", "QUIC与HTTP3代理", "CDN回源"],
+      "searchIntent": "解决特定网站打不开或UDP流媒体卡顿的底层协议问题",
+      "targetUser": "遇到部分站点加载异常的进阶桌面与路由器用户",
+      "uniqueValue": "解析双栈泄露、MTU分片黑洞及HTTP3/UDP阻断机制",
+      "topic": "网络连接全过程",
+      "pillarPage": "/knowledge/",
+      "relatedLinks": ["/troubleshooting/nodes-ok-no-internet", "/troubleshooting/isp-troubleshooting", "/knowledge/line-architecture-guide"]
+    },
+    {
+      "url": "/tutorials/home-router-and-office-network",
+      "h1": "家庭路由器代理部署与企业办公网络受限应对指南",
+      "coreKeyword": "家庭路由器代理部署",
+      "secondaryKeywords": ["企业办公网络代理限制", "Wi-Fi切换断连", "多设备带宽瓶颈"],
+      "searchIntent": "规划全屋透明代理或在受限办公网排查连通性",
+      "targetUser": "家庭软路由用户及公司内网办公用户",
+      "uniqueValue": "对比旁路由与主路由方案，拆解办公网端口拦截与切网重连",
+      "topic": "家庭与办公网络",
+      "pillarPage": "/clients/",
+      "relatedLinks": ["/tutorials/rules-global-tun", "/price/multi-device-plans", "/troubleshooting/mobile-ok-pc-fail"]
+    },
+    {
+      "url": "/price/traffic-reset-and-expiry",
+      "h1": "套餐流量刷新日期计算、设备数 vs 在线数与到期续费规则",
+      "coreKeyword": "套餐流量刷新日期计算",
+      "secondaryKeywords": ["设备数量限制", "同时在线数量", "订阅到期影响"],
+      "searchIntent": "弄清计费周期与并发限制避免额外扣费或断网",
+      "targetUser": "准备下单或续费/升级套餐的用户",
+      "uniqueValue": "区分购买日重置与自然月重置，厘清设备数与并发IP边界",
+      "topic": "套餐和消费规则",
+      "pillarPage": "/price/",
+      "relatedLinks": ["/price/pre-purchase-checklist", "/price/billing-cycles", "/price/multi-device-plans"]
+    },
+    {
+      "url": "/knowledge/dns-webrtc-leak-and-privacy",
+      "h1": "DNS 泄漏、WebRTC 泄漏检测与订阅链接防泄露安全指南",
+      "coreKeyword": "DNS泄漏检测",
+      "secondaryKeywords": ["WebRTC泄漏", "订阅链接泄露风险", "公共Wi-Fi代理安全"],
+      "searchIntent": "检测并修补代理使用中的隐私与凭据泄露风险",
+      "targetUser": "注重个人隐私与公共Wi-Fi安全的用户",
+      "uniqueValue": "提供可执行泄漏自检方法与订阅Token重置规范",
+      "topic": "网络安全与隐私",
+      "pillarPage": "/knowledge/",
+      "relatedLinks": ["/brands/kexinyun", "/troubleshooting/dns-and-split-issues", "/about/privacy"]
+    },
+    {
+      "url": "/troubleshooting/partial-site-and-media-issues",
+      "h1": "为什么部分网站打不开、视频能播图片不加载或上传下载不对等？",
+      "coreKeyword": "部分网站打不开原因",
+      "secondaryKeywords": ["视频能播图片不加载", "上传下载速度差异", "延迟低但不稳定"],
+      "searchIntent": "诊断非完全断网但体验残缺的细分网络故障",
+      "targetUser": "遇到图片裂图、单向限速或部分站点异常的用户",
+      "uniqueValue": "针对CDN域分流不一致、BDP上下行不对称与微丢包给出对策",
+      "topic": "网络体验诊断",
+      "pillarPage": "/troubleshooting/",
+      "relatedLinks": ["/troubleshooting/dns-and-split-issues", "/knowledge/latency-jitter-packet-loss", "/knowledge/region-selection"]
+    },
+    {
+      "url": "/knowledge/brand-domain-and-price-verification",
+      "h1": "品牌更换域名核实、推广与官网价差及虚假住宅 IP 识别方法",
+      "coreKeyword": "品牌更换域名核实",
+      "secondaryKeywords": ["虚假住宅IP识别", "官网与推广价差", "判断价格过期"],
+      "searchIntent": "验证品牌真伪与最新有效入口及价格",
+      "targetUser": "担心钓鱼网站或过期评测信息的谨慎购买者",
+      "uniqueValue": "建立防钓鱼入口核对、价格时效判断与IP属性识别框架",
+      "topic": "品牌资料核验",
+      "pillarPage": "/brands/",
+      "relatedLinks": ["/knowledge/how-to-verify-line-claims", "/about/correction", "/brands/edgenova"]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 64" width="200" height="64" fill="none">
+  <rect x="1.5" y="1.5" width="197" height="61" rx="10" fill="#FFFFFF" fill-opacity="0.95" stroke="rgba(100, 116, 139, 0.35)" stroke-width="1.5"/>
+  <path d="M12 46L22 18H29L19 46H12Z" fill="#0284C7"/>
+  <path d="M24 46L34 18H39L29 46H24Z" fill="#061021" fill-opacity="0.82"/>
+  <text x="50" y="34" fill="#061021" font-family="PingFang SC, Microsoft YaHei, Inter, sans-serif" font-size="21" font-weight="700" letter-spacing="1">云界线</text>
+  <text x="50" y="50" fill="#475569" font-family="JetBrains Mono, Consolas, monospace" font-size="10" letter-spacing="1.2">NO.07 · WORDMARK</text>
+</svg>

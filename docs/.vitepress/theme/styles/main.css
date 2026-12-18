@@ -1,0 +1,326 @@
+/* ==========================================================================
+   梯子极速 (tizispeed.blog) V3.0 — 浅色简约推荐站设计系统
+   Palette: White (#FFFFFF) / Light Gray (#F7F8FA) / Blue (#2563EB) / Black (#111827) / Gray (#374151)
+   ========================================================================== */
+
+:root {
+  --fj-bg: #ffffff;
+  --fj-bg-alt: #f7f8fa;
+  --fj-bg-subtle: #f1f5f9;
+  --fj-border: #e5e7eb;
+  --fj-border-strong: #d1d5db;
+  --fj-text: #374151;
+  --fj-text-muted: #6b7280;
+  --fj-heading: #111827;
+  --fj-blue: #2563eb;
+  --fj-blue-hover: #1d4ed8;
+  --fj-blue-soft: #eff6ff;
+  --fj-blue-border: #bfdbfe;
+  --fj-green: #059669;
+  --fj-green-soft: #ecfdf5;
+  --fj-amber: #b45309;
+  --fj-amber-soft: #fffbeb;
+  --fj-shadow: 0 1px 3px rgba(17, 24, 39, 0.06);
+  --fj-radius: 8px;
+  --fj-radius-sm: 6px;
+  --fj-max-w: 1240px;
+  --fj-font: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Inter", system-ui, -apple-system, sans-serif;
+  --fj-mono: "JetBrains Mono", Consolas, monospace;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background-color: var(--fj-bg);
+  color: var(--fj-text);
+  font-family: var(--fj-font);
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--fj-bg);
+  color: var(--fj-text);
+  line-height: 1.75;
+  font-size: 15.5px;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+
+.fj-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.fj-main {
+  flex: 1;
+}
+
+.fj-wrap {
+  width: 100%;
+  max-width: var(--fj-max-w);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.fj-home-main .fj-wrap {
+  padding: 0;
+  max-width: 100%;
+}
+
+.fj-sec {
+  padding: 28px 0;
+  border-bottom: 1px solid var(--fj-border);
+}
+
+.fj-sec:last-child {
+  border-bottom: none;
+}
+
+.fj-sec--alt {
+  background-color: var(--fj-bg-alt);
+  padding: 26px 20px;
+  border-radius: var(--fj-radius);
+  border: 1px solid var(--fj-border);
+  margin: 20px 0;
+}
+
+.fj-sec-title {
+  margin: 0 0 8px;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--fj-heading);
+  line-height: 1.3;
+}
+
+.fj-sec-desc {
+  margin: 0 0 22px;
+  color: var(--fj-text-muted);
+  font-size: 0.94rem;
+}
+
+/* Simple Clean Buttons */
+.fj-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 9px 18px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  border-radius: var(--fj-radius-sm);
+  text-decoration: none !important;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+  white-space: nowrap;
+}
+
+.fj-btn--primary {
+  background-color: var(--fj-blue);
+  color: #ffffff !important;
+}
+
+.fj-btn--primary:hover {
+  background-color: var(--fj-blue-hover);
+}
+
+.fj-btn--outline {
+  background-color: #ffffff;
+  color: var(--fj-heading) !important;
+  border-color: var(--fj-border-strong);
+}
+
+.fj-btn--outline:hover {
+  border-color: var(--fj-blue);
+  color: var(--fj-blue) !important;
+}
+
+.fj-btn--sm {
+  padding: 6px 12px;
+  font-size: 0.84rem;
+}
+
+/* Badges */
+.fj-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.fj-badge--featured {
+  background: var(--fj-blue-soft);
+  color: var(--fj-blue);
+  border: 1px solid var(--fj-blue-border);
+}
+
+.fj-badge--gray {
+  background: var(--fj-bg-subtle);
+  color: var(--fj-text-muted);
+  border: 1px solid var(--fj-border);
+}
+
+.fj-badge--green {
+  background: var(--fj-green-soft);
+  color: var(--fj-green);
+}
+
+/* Clean Data Tables */
+.fj-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid var(--fj-border);
+  border-radius: var(--fj-radius);
+  background: #ffffff;
+}
+
+.fj-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  text-align: left;
+}
+
+.fj-table th,
+.fj-table td {
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--fj-border);
+  vertical-align: top;
+  line-height: 1.55;
+}
+
+.fj-table thead th {
+  background: var(--fj-bg-alt);
+  color: var(--fj-heading);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.fj-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.fj-table a {
+  color: var(--fj-blue);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.fj-table a:hover {
+  text-decoration: underline;
+}
+
+/* Editorial Prose (Inner Articles, Brand Reviews, Tutorials, Troubleshooting) */
+.fj-prose {
+  color: var(--fj-text);
+  font-size: 15.5px;
+  line-height: 1.8;
+}
+
+.fj-prose h1 {
+  margin: 0 0 14px;
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: var(--fj-heading);
+  line-height: 1.3;
+}
+
+.fj-prose h2 {
+  margin: 28px 0 12px;
+  padding-top: 20px;
+  border-top: 1px solid var(--fj-border);
+  font-size: 1.28rem;
+  font-weight: 700;
+  color: var(--fj-heading);
+}
+
+.fj-prose h3 {
+  margin: 20px 0 8px;
+  font-size: 1.08rem;
+  font-weight: 700;
+  color: var(--fj-heading);
+}
+
+.fj-prose p {
+  margin: 0 0 14px;
+}
+
+.fj-prose ul,
+.fj-prose ol {
+  margin: 0 0 16px;
+  padding-left: 22px;
+}
+
+.fj-prose li {
+  margin-bottom: 6px;
+}
+
+.fj-prose strong {
+  color: var(--fj-heading);
+}
+
+.fj-prose a {
+  color: var(--fj-blue);
+  text-decoration: none;
+}
+
+.fj-prose a:hover {
+  text-decoration: underline;
+}
+
+.fj-prose code {
+  font-family: var(--fj-mono);
+  font-size: 0.88em;
+  background: var(--fj-bg-subtle);
+  padding: 2px 5px;
+  border-radius: 4px;
+  color: var(--fj-heading);
+}
+
+.fj-prose table {
+  display: block;
+  width: 100%;
+  overflow-x: auto;
+  border-collapse: collapse;
+  margin: 18px 0;
+  font-size: 14px;
+}
+
+.fj-prose th,
+.fj-prose td {
+  border: 1px solid var(--fj-border);
+  padding: 10px 12px;
+  text-align: left;
+}
+
+.fj-prose th {
+  background: var(--fj-bg-alt);
+  color: var(--fj-heading);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+@media (max-width: 767px) {
+  .fj-wrap {
+    padding: 0 16px;
+  }
+  .fj-sec {
+    padding: 32px 0;
+  }
+  .fj-sec-title {
+    font-size: 1.25rem;
+  }
+  .fj-prose h1 {
+    font-size: 1.45rem;
+  }
+}

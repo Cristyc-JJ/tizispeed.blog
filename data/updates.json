@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "1.1.0",
+  "updates": [
+    {
+      "date": "2026-12-18",
+      "type": "浅色改版与真实品牌数据入库",
+      "scope": "全站切换冰川钛银浅色系，并引入 12 家真实 WebP Logo 与完整套餐参数",
+      "summary": "依据站长提供的关联站点 fanqiangjichang.cc 与 jichangssr.vip 补全 12 家品牌真实 WebP Logo、套餐价格、月流量梯度、协议栈、客户端兼容性与优惠码信息，并同步切换为浅色冰川钛银视觉系统。"
+    },
+    {
+      "date": "2026-12-18",
+      "type": "建站初始化",
+      "scope": "全站 12 家品牌数据库与 4D Speed Racing 架构上线",
+      "summary": "完成梯子极速 (tizispeed.blog) 独立设计系统、12 家品牌固定商业展示序列、官方注册入口收录与核验状态字段初始化。"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "tizispeed-blog",
+  "version": "1.0.0",
+  "private": true,
+  "description": "梯子极速 (tizispeed.blog) - 4D 竞速主题中文梯子推荐、排行榜与网络技术指南",
+  "type": "module",
+  "scripts": {
+    "dev": "vitepress dev docs",
+    "build": "vitepress build docs && node scripts/postbuild.mjs && npx pagefind --site docs/.vitepress/dist --output-subdir pagefind",
+    "preview": "vitepress preview docs",
+    "audit:content": "node scripts/audit-content.mjs",
+    "audit:seo": "node scripts/audit-seo.mjs"
+  },
+  "dependencies": {
+    "vitepress": "^1.6.3",
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "pagefind": "^1.3.0",
+    "typescript": "^5.8.2"
+  }
+}

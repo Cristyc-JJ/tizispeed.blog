@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "1.0.0",
+  "hierarchy": {
+    "root": "/",
+    "pillars": ["/ranking/", "/2026/", "/2027/", "/brands/", "/compare/", "/knowledge/", "/price/", "/clients/", "/troubleshooting/"]
+  },
+  "clusters": {
+    "brands": {
+      "pillar": "/brands/",
+      "ranking": "/ranking/",
+      "pages": [
+        "/brands/edgenova", "/brands/jilianyun", "/brands/guangnianti", "/brands/sujie",
+        "/brands/kuaili", "/brands/kexinyun", "/brands/yunjiexian", "/brands/dalaoyun",
+        "/brands/huanqiuti", "/brands/shandianshu", "/brands/liulianyun", "/brands/shenxing"
+      ]
+    },
+    "compare": {
+      "pillar": "/compare/",
+      "pages": [
+        "/compare/edgenova-vs-jilianyun", "/compare/edgenova-vs-guangnianti", "/compare/edgenova-vs-sujie",
+        "/compare/edgenova-vs-kuaili", "/compare/jilianyun-vs-guangnianti", "/compare/sujie-vs-kexinyun",
+        "/compare/kuaili-vs-yunjiexian", "/compare/dalaoyun-vs-huanqiuti", "/compare/shandianshu-vs-liulianyun",
+        "/compare/liulianyun-vs-shenxing", "/compare/kexinyun-vs-dalaoyun", "/compare/all-12-brands"
+      ]
+    },
+    "knowledge": {
+      "pillar": "/knowledge/",
+      "pages": [
+        "/knowledge/line-architecture-guide", "/knowledge/what-is-iepl", "/knowledge/iepl-vs-iplc",
+        "/knowledge/bgp-and-transit", "/knowledge/direct-vs-transit", "/knowledge/dedicated-vs-public",
+        "/knowledge/why-slower-at-night", "/knowledge/latency-jitter-packet-loss", "/knowledge/traffic-multiplier",
+        "/knowledge/region-selection", "/knowledge/how-to-verify-line-claims", "/knowledge/isp-differences"
+      ]
+    },
+    "price": {
+      "pillar": "/price/",
+      "pages": [
+        "/2026/", "/price/", "/price/cost-effective-guide", "/price/low-traffic-guide",
+        "/price/traffic-tiers-guide", "/price/billing-cycles", "/price/per-gb-cost",
+        "/beginner/", "/price/multi-device-plans", "/price/pre-purchase-checklist"
+      ]
+    },
+    "clients": {
+      "pillar": "/clients/",
+      "pages": [
+        "/clients/windows-clash-verge-rev", "/clients/clash-verge-rev-guide", "/clients/windows-subscription",
+        "/clients/macos-guide", "/clients/mac-client-selection", "/clients/ios-shadowrocket",
+        "/clients/ios-subscription-faq", "/clients/android-guide"
+      ]
+    },
+    "troubleshooting": {
+      "pillar": "/troubleshooting/",
+      "pages": [
+        "/troubleshooting/cannot-connect", "/troubleshooting/node-timeout", "/troubleshooting/subscription-failed",
+        "/troubleshooting/evening-peak-slowdown", "/troubleshooting/dns-and-split-issues",
+        "/troubleshooting/mobile-ok-pc-fail", "/troubleshooting/nodes-ok-no-internet",
+        "/troubleshooting/isp-troubleshooting"
+      ]
+    }
+  }
+}

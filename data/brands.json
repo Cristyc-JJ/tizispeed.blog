@@ -1,0 +1,1028 @@
+{
+  "schemaVersion": "1.1.0",
+  "lastGlobalAudit": "2026-12-18",
+  "statusLegend": ["已核实", "官方宣称", "第三方参考", "待核实", "已过期"],
+  "brands": [
+    {
+      "rank": 1,
+      "id": "edgenova",
+      "name": "边缘节点",
+      "enName": "EdgeNova",
+      "isFeatured": true,
+      "role": "全站唯一主推品牌",
+      "tagline": "高端全线 IPLC 专线机场，200+ 全球节点、全系 1x 流量倍率且不限同时在线设备数",
+      "affiliateUrl": "https://cristyc.edgenovaaff.cc/#/register?code=WWiIvxL9",
+      "logo": "/brand-logos/edgenova.webp",
+      "logoType": "官方品牌 WebP Logo（参考自站长关联站点 jichangssr.vip）",
+      "promoCode": "xk808（8 折）",
+      "detailPath": "/brands/edgenova",
+      "lastVerified": "2026-12-18",
+      "fields": {
+        "lineArchitecture": {
+          "value": "全线 IPLC 专线（200+ 全球节点，全节点 1x 倍率，晚高峰低抖动不限速；注：早期外部资料曾出现 IEPL 表述，站长关联站已核实为全线 IPLC）",
+          "shortLabel": "全线 IPLC 专线 · 1x 倍率",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "startingPrice": {
+          "value": 22,
+          "display": "月付 ¥22 起（8 折码 xk808 折后约 ¥17.6/月）；限时年付 ¥89/年；不限时 ¥168/200GB",
+          "currency": "CNY",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "monthlyTraffic": {
+          "value": 120,
+          "display": "120 GB / 月（标准月付）｜ 200 GB 不限时流量包",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "regions": {
+          "value": ["香港", "日本", "新加坡", "美国"],
+          "display": "200+ 全球节点（含香港、日本、新加坡、美国等主流地区）",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "protocols": {
+          "value": ["V2Ray", "Trojan", "Shadowsocks"],
+          "display": "V2Ray / Trojan / Shadowsocks",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "clients": {
+          "value": ["Clash Verge Rev", "Mihomo", "FlClash", "Shadowrocket", "v2rayN"],
+          "display": "Clash Verge Rev、Mihomo、FlClash、Shadowrocket、v2rayN（Windows / macOS / iOS / Android）",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "deviceLimit": {
+          "value": "不限同时在线设备数",
+          "display": "不限同时在线设备数",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "trafficMultiplier": {
+          "value": "1x",
+          "display": "全节点统一 1x 倍率，高峰不降速",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "aiSupport": {
+          "value": "支持解锁 ChatGPT 等主流 AI 服务（建议避开香港节点，Claude/Gemini 以实际节点为准）",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "streamingSupport": {
+          "value": "支持解锁 Netflix 等主流 4K 流媒体",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "targetAudience": {
+          "value": "注重全线 IPLC 专线稳定性、1x 倍率透明计费、多设备并发与 AI/4K 流媒体的主力用户",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        }
+      },
+      "highlights": [
+        "全线 IPLC 专线 + 200+ 全球节点，全节点统一 1x 流量倍率",
+        "不限同时在线设备数，覆盖极界月付（¥22/120GB）、限时年付（¥89/年）及 ¥168/200GB 不限时包",
+        "支持 V2Ray / Trojan / Shadowsocks，兼容 Clash Verge Rev、Mihomo、Shadowrocket 等主流客户端"
+      ]
+    },
+    {
+      "rank": 2,
+      "id": "jilianyun",
+      "name": "极连云",
+      "enName": "JiLianYun",
+      "isFeatured": false,
+      "role": "普通收录品牌",
+      "tagline": "全 IPLC 专线（最高 2.5Gbps）+ 多站 BGP 中转，100GB–1TB 全梯度大流量与 1x 倍率",
+      "affiliateUrl": "https://vipmjj01.jlyvipaff.com/#/?code=Uc4Y2yl5",
+      "logo": "/brand-logos/jilianyun.webp",
+      "logoType": "官方品牌 WebP Logo（参考自站长关联站点 jichangssr.vip）",
+      "promoCode": "JLY888（长周期 1 年 8 折 / 2 年 7 折 / 3 年 6 折）",
+      "detailPath": "/brands/jilianyun",
+      "lastVerified": "2026-12-18",
+      "fields": {
+        "lineArchitecture": {
+          "value": "全 IPLC 专线（最高 2.5Gbps 带宽）+ 多站 BGP 中转入口优化",
+          "shortLabel": "全 IPLC + 多站 BGP · 1x",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "startingPrice": {
+          "value": 18,
+          "display": "月付 ¥18 起（100GB/月）｜ 年付 ¥172.8 起（另有 ¥96 限时年付 60GB/月、¥399/600GB 不限时）",
+          "currency": "CNY",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "monthlyTraffic": {
+          "value": 100,
+          "display": "100 GB / 200 GB / 500 GB / 1 TB 月付梯度 + 600 GB 不限时",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "regions": {
+          "value": ["香港", "日本", "新加坡", "美国"],
+          "display": "150+ 全球主流地区节点（完整列表以官网为准）",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "protocols": {
+          "value": ["V2Ray", "Trojan", "Shadowsocks"],
+          "display": "V2Ray / Trojan / Shadowsocks",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "clients": {
+          "value": ["Clash Verge Rev", "Mihomo", "Shadowrocket", "Stash", "v2rayN"],
+          "display": "Clash Verge Rev、Mihomo、Shadowrocket、Stash、v2rayN",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "deviceLimit": {
+          "value": "不限同时使用客户端数量",
+          "display": "不限同时使用客户端数量",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "trafficMultiplier": {
+          "value": "1x",
+          "display": "1x 倍率（晚高峰不限速）",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "aiSupport": {
+          "value": "支持主流 AI 服务（建议选日/新/美节点）",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "streamingSupport": {
+          "value": "支持 4K 流媒体播放",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "targetAudience": {
+          "value": "需要 100GB–1TB 完整流量梯度、看重三网 BGP 接入与 IPLC 专线的个人与重度用户",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        }
+      },
+      "highlights": [
+        "150+ 节点、全线 1x 倍率，不限同时在线客户端数量",
+        "套餐从 ¥18/100GB 到 ¥122/1TB 全覆盖，另提供 ¥399/600GB 不限时大包"
+      ]
+    },
+    {
+      "rank": 3,
+      "id": "guangnianti",
+      "name": "光年梯",
+      "enName": "Lightyear",
+      "isFeatured": false,
+      "role": "普通收录品牌",
+      "tagline": "全程 IPLC 物理专线（最高 2.5Gbps），支持 VLESS/Hysteria2 现代协议与独享私人专线",
+      "affiliateUrl": "https://gnt001.gntvipaff.cc/#/?code=MGibKzrz",
+      "logo": "/brand-logos/guangnianti.webp",
+      "logoType": "官方品牌 WebP Logo（参考自站长关联站点 jichangssr.vip）",
+      "promoCode": "GNT80（8 折）",
+      "detailPath": "/brands/guangnianti",
+      "lastVerified": "2026-12-18",
+      "fields": {
+        "lineArchitecture": {
+          "value": "全程 IPLC 物理专线（最高 2.5Gbps）+ 可选 500GB/月独享私人专线",
+          "shortLabel": "全程 IPLC + 可选独享",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "startingPrice": {
+          "value": 18,
+          "display": "月付 ¥18 起（110GB/月）｜ 年付 ¥172.8 起 ｜ 限时年付 ¥89（50GB/月）｜ 独享 ¥680/月",
+          "currency": "CNY",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "monthlyTraffic": {
+          "value": 110,
+          "display": "110 GB / 220 GB / 450 GB / 900 GB 月付梯度",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "regions": {
+          "value": ["香港", "日本", "新加坡", "美国"],
+          "display": "120+ 全球主流地区节点（完整列表以官网为准）",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "protocols": {
+          "value": ["VLESS", "Trojan", "Hysteria2"],
+          "display": "VLESS / Trojan / Hysteria2（现代协议栈）",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "clients": {
+          "value": ["Clash Verge Rev", "Mihomo", "FlClash", "Shadowrocket", "sing-box", "Hiddify"],
+          "display": "Clash Verge Rev、Mihomo、FlClash、Shadowrocket、sing-box、Hiddify",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "deviceLimit": {
+          "value": "不限同时在线客户端数量",
+          "display": "不限同时在线客户端数量",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "trafficMultiplier": {
+          "value": "1x",
+          "display": "1x 倍率（晚高峰不限速）",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "aiSupport": {
+          "value": "支持主流 AI 服务与现代协议低延迟接入",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "streamingSupport": {
+          "value": "支持主流流媒体解锁",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "targetAudience": {
+          "value": "偏好 VLESS / Hysteria2 现代协议栈或需要独立私人专线带宽的进阶用户",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        }
+      },
+      "highlights": [
+        "全面支持 VLESS / Trojan / Hysteria2，兼容 sing-box、Hiddify 与 Mihomo",
+        "120+ 节点 1x 倍率且不限设备，并额外提供 ¥680/月 独享私人专线选项"
+      ]
+    },
+    {
+      "rank": 4,
+      "id": "sujie",
+      "name": "速界",
+      "enName": "SpeedWorld",
+      "isFeatured": false,
+      "role": "普通收录品牌",
+      "tagline": "IEPL 企业级专线，跨服游戏与 PS/Xbox 主机优化，四周期定价全公开",
+      "affiliateUrl": "https://wudaogang.speedworldaff.com/#/register?code=HOJbbjuY",
+      "logo": "/brand-logos/sujie.webp",
+      "logoType": "官方品牌 WebP Logo（参考自站长关联站点 jichangssr.vip）",
+      "promoCode": "sujie888",
+      "detailPath": "/brands/sujie",
+      "lastVerified": "2026-12-18",
+      "fields": {
+        "lineArchitecture": {
+          "value": "IEPL 企业级专线（针对跨服游戏低丢包与 4K/8K 影音优化）",
+          "shortLabel": "IEPL 企业级专线",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "startingPrice": {
+          "value": 25,
+          "display": "月付 ¥25 起（150GB/月；季付 ¥71 / 半年付 ¥135 / 年付 ¥255，活动起步记录 ¥15/月）",
+          "currency": "CNY",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "monthlyTraffic": {
+          "value": 150,
+          "display": "150 GB / 300 GB / 600 GB / 1200 GB 四档月流量",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "regions": {
+          "value": ["香港", "日本", "新加坡", "美国"],
+          "display": "160+ 主流亚太与欧美节点",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "protocols": {
+          "value": ["V2Ray", "Trojan"],
+          "display": "V2Ray / Trojan",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "clients": {
+          "value": ["Clash Verge Rev", "Mihomo", "FlClash", "Shadowrocket", "v2rayN"],
+          "display": "Clash Verge Rev、Mihomo、FlClash、Shadowrocket、v2rayN（含 Router / 主机）",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "deviceLimit": {
+          "value": "不限同时在线设备数（含 PS/Xbox）",
+          "display": "不限同时在线设备数（含 PS/Xbox）",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "trafficMultiplier": {
+          "value": "以官网实时节点标注为准",
+          "display": "常规以官网实时节点标注为准",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "aiSupport": {
+          "value": "支持主流地区节点访问 ChatGPT / Claude",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "streamingSupport": {
+          "value": "支持 4K/8K 主流流媒体播放",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "targetAudience": {
+          "value": "需要月/季/半年/年四周期透明定价、大流量梯度及 PS/Xbox 主机加速的多端用户",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        }
+      },
+      "highlights": [
+        "160+ 节点，月/季/半年/年四周期价格全公开（150GB–1200GB）",
+        "不限同时在线设备数，支持 Windows/macOS/移动端及路由器/PS/Xbox 主机"
+      ]
+    },
+    {
+      "rank": 5,
+      "id": "kuaili",
+      "name": "快狸",
+      "enName": "KuaiLi",
+      "isFeatured": false,
+      "role": "普通收录品牌",
+      "tagline": "BGP 三网优化中转 + 专线备份，¥15 低门槛月付新手友好方案",
+      "affiliateUrl": "https://yj2081.kuailiaff.com/#/register?code=531W9eSU",
+      "logo": "/brand-logos/kuaili.webp",
+      "logoType": "官方品牌 WebP Logo（参考自站长关联站点 jichangssr.vip）",
+      "promoCode": "kl888",
+      "detailPath": "/brands/kuaili",
+      "lastVerified": "2026-12-18",
+      "fields": {
+        "lineArchitecture": {
+          "value": "BGP 三网优化中转 + 专线冗余备份",
+          "shortLabel": "BGP 中转 + 专线备份",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "startingPrice": {
+          "value": 15,
+          "display": "月付 ¥15 起（50GB/月）｜ 100GB ¥22 ｜ 250GB ¥35 ｜ 500GB ¥95",
+          "currency": "CNY",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "monthlyTraffic": {
+          "value": 50,
+          "display": "50 GB / 100 GB / 250 GB / 500 GB 多档月付",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "regions": {
+          "value": ["美国", "日本", "新加坡"],
+          "display": "140+ 节点（含美国、日本、新加坡等主流地区）",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "protocols": {
+          "value": ["V2Ray", "Shadowsocks"],
+          "display": "V2Ray / Shadowsocks",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "clients": {
+          "value": ["Clash Verge Rev", "Mihomo", "FlClash", "Shadowrocket", "v2rayN"],
+          "display": "Clash Verge Rev、Mihomo、FlClash、Shadowrocket、v2rayN",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "deviceLimit": {
+          "value": "不限同时在线设备数",
+          "display": "不限同时在线设备数",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "trafficMultiplier": {
+          "value": "以官网节点实时标注为准",
+          "display": "以官网节点实时标注为准",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "aiSupport": {
+          "value": "支持美/日/新节点接入 ChatGPT 与 Claude",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "streamingSupport": {
+          "value": "支持主流流媒体解锁",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "targetAudience": {
+          "value": "低门槛月付试错新手（¥15 起）及看重 250GB/¥35 高性价比的中度用户",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        }
+      },
+      "highlights": [
+        "月猩小包 ¥15/50GB 起步门槛极低，250GB 灵狸标准版仅 ¥35/月",
+        "140+ 节点不限同时在线设备数，三网 BGP 优化配合专线冗余"
+      ]
+    },
+    {
+      "rank": 6,
+      "id": "kexinyun",
+      "name": "可信云",
+      "enName": "Kosing Cloud",
+      "isFeatured": false,
+      "role": "普通收录品牌",
+      "tagline": "隐私优先 IEPL 专线，支持 VLESS/Trojan 现代协议与 ¥15 低门槛月付",
+      "affiliateUrl": "https://shadow_vps.kosingaff.com/#/register?code=R2ekQaIx",
+      "logo": "/brand-logos/kexinyun.webp",
+      "logoType": "官方品牌 WebP Logo（参考自站长关联站点 jichangssr.vip）",
+      "promoCode": "kxy80（8 折）",
+      "detailPath": "/brands/kexinyun",
+      "lastVerified": "2026-12-18",
+      "fields": {
+        "lineArchitecture": {
+          "value": "IEPL 跨境专线结合 VLESS/Trojan 加密传输（强调无日志与隐私优先）",
+          "shortLabel": "IEPL 专线 · 隐私优先",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "startingPrice": {
+          "value": 15,
+          "display": "月付 ¥15 起（60GB/月）｜ 150GB ¥25 ｜ 300GB ¥50 ｜ 600GB ¥100 ｜ 年付 ¥96",
+          "currency": "CNY",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "monthlyTraffic": {
+          "value": 60,
+          "display": "60 GB / 150 GB / 300 GB / 600 GB 月度配额",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "regions": {
+          "value": ["美国", "日本", "新加坡"],
+          "display": "110+ 节点（含美国、日本、新加坡等主流地区）",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "protocols": {
+          "value": ["VLESS", "Trojan"],
+          "display": "VLESS / Trojan",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "clients": {
+          "value": ["Clash Verge Rev", "Mihomo", "Shadowrocket", "v2rayN"],
+          "display": "Clash Verge Rev、Mihomo、Shadowrocket、v2rayN",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "deviceLimit": {
+          "value": "全平台支持（具体同时在线数以官网条款为准）",
+          "display": "全平台支持（具体并发数以官网条款为准）",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "trafficMultiplier": {
+          "value": "以官网节点实时标注为准",
+          "display": "以官网节点实时标注为准",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "aiSupport": {
+          "value": "支持常见美/日/新节点访问 AI 服务",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "streamingSupport": {
+          "value": "支持常见流媒体解锁",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "targetAudience": {
+          "value": "关注无日志隐私政策、VLESS/Trojan 协议及 ¥15 低门槛 IEPL 专线的用户",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        }
+      },
+      "highlights": [
+        "强调无日志政策与匿名支付选项，采用 VLESS / Trojan 现代协议",
+        "IEPL 专线月付 ¥15/60GB 起步，支持 8 折优惠码 kxy80"
+      ]
+    },
+    {
+      "rank": 7,
+      "id": "yunjiexian",
+      "name": "云界线",
+      "enName": "YunJieXian",
+      "isFeatured": false,
+      "role": "普通收录品牌",
+      "tagline": "IEPL 基础专线与 120+ 节点，7 折码 yjx888 折后约 ¥15.40/月起",
+      "affiliateUrl": "https://youxia01.yunjiexianaff.com/#/?code=XSJTV7XT",
+      "logo": "/brand-logos/yunjiexian.webp",
+      "logoType": "官方品牌 WebP Logo（参考自站长关联站点 jichangssr.vip）",
+      "promoCode": "yjx888（7 折）",
+      "detailPath": "/brands/yunjiexian",
+      "lastVerified": "2026-12-18",
+      "fields": {
+        "lineArchitecture": {
+          "value": "IEPL 基础专线架构（120+ 节点）",
+          "shortLabel": "IEPL 基础专线",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "startingPrice": {
+          "value": 22,
+          "display": "月付 ¥22 起（7 折码 yjx888 折后约 ¥15.40/月起）",
+          "currency": "CNY",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "monthlyTraffic": {
+          "value": null,
+          "display": "以官网商店页实时上架档位为准（待核实）",
+          "status": "待核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "regions": {
+          "value": ["美国", "日本", "新加坡"],
+          "display": "120+ 节点（含美国、日本、新加坡等主流地区）",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "protocols": {
+          "value": ["Shadowsocks", "Trojan"],
+          "display": "Shadowsocks / Trojan",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "clients": {
+          "value": ["Clash Verge Rev", "Mihomo", "FlClash", "Shadowrocket", "v2rayN"],
+          "display": "Clash Verge Rev、Mihomo、FlClash、Shadowrocket、v2rayN",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "deviceLimit": {
+          "value": "全平台支持（并发数以官网为准）",
+          "display": "全平台支持（并发数以官网为准）",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "trafficMultiplier": {
+          "value": "以官网节点实时标注为准",
+          "display": "以官网节点实时标注为准",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "aiSupport": {
+          "value": "支持美/日/新节点访问 AI 工具",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "streamingSupport": {
+          "value": "支持主流流媒体基础解锁",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "targetAudience": {
+          "value": "寻找 ¥15 左右折后价备用 IEPL 专线或轻量日常浏览的用户",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        }
+      },
+      "highlights": [
+        "7 折优惠码 yjx888 折后 ¥15.40/月起即可接入 IEPL 基础专线",
+        "120+ 节点采用 Shadowsocks / Trojan 协议，兼容主流客户端"
+      ]
+    },
+    {
+      "rank": 8,
+      "id": "dalaoyun",
+      "name": "大佬云",
+      "enName": "DaLaoYun",
+      "isFeatured": false,
+      "role": "普通收录品牌",
+      "tagline": "多线 IEPL + 多地 BGP 融合架构，180+ 全球节点并支持家庭多端共享",
+      "affiliateUrl": "https://liu01.dalaoyunaff.com/#/?code=LqIwc3Nf",
+      "logo": "/brand-logos/dalaoyun.webp",
+      "logoType": "官方品牌 WebP Logo（参考自站长关联站点 jichangssr.vip）",
+      "promoCode": "dly88（7 折）",
+      "detailPath": "/brands/dalaoyun",
+      "lastVerified": "2026-12-18",
+      "fields": {
+        "lineArchitecture": {
+          "value": "多线 IEPL 专线 + 多地 BGP 入口融合架构",
+          "shortLabel": "多线 IEPL + 多地 BGP",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "startingPrice": {
+          "value": 23,
+          "display": "月付 ¥23 起（7 折码 dly88 折后约 ¥16.10/月起）",
+          "currency": "CNY",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "monthlyTraffic": {
+          "value": null,
+          "display": "各档位精确月流量配额以官网商店页为准（待核实）",
+          "status": "待核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "regions": {
+          "value": ["香港", "日本", "新加坡", "美国"],
+          "display": "180+ 全球主流节点（覆盖面广）",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "protocols": {
+          "value": ["Shadowsocks", "Trojan"],
+          "display": "Shadowsocks / Trojan",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "clients": {
+          "value": ["Clash Verge Rev", "Mihomo", "Shadowrocket", "v2rayN"],
+          "display": "Clash Verge Rev、Mihomo、Shadowrocket、v2rayN",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "deviceLimit": {
+          "value": "支持多终端同时在线使用（家庭多端共享）",
+          "display": "支持家庭与多终端同时在线共享",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "trafficMultiplier": {
+          "value": "以官网节点实时标注为准",
+          "display": "以官网节点实时标注为准",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "aiSupport": {
+          "value": "适合 AI 工具与多终端并发访问",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "streamingSupport": {
+          "value": "支持主流 4K 流媒体与家庭多端共享",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "targetAudience": {
+          "value": "需要 180+ 丰富节点、家庭多终端共享及 4K 流媒体访问的用户",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        }
+      },
+      "highlights": [
+        "180+ 全球节点覆盖面广，多地 BGP + 多线 IEPL 容灾",
+        "支持家庭多端并发共享，使用 7 折码 dly88 后约 ¥16.10/月起"
+      ]
+    },
+    {
+      "rank": 9,
+      "id": "huanqiuti",
+      "name": "环球梯",
+      "enName": "HuanQiuTi",
+      "isFeatured": false,
+      "role": "普通收录品牌",
+      "tagline": "BGP 中转 + IEPL 专线组合，100+ 热门地区节点与低门槛入门方案",
+      "affiliateUrl": "https://123pps01.huanqiutiaff.com/#/?code=1T3PsUTF",
+      "logo": "/brand-logos/huanqiuti.webp",
+      "logoType": "官方品牌 WebP Logo（参考自站长关联站点 jichangssr.vip）",
+      "promoCode": "HQ66（7 折）",
+      "detailPath": "/brands/huanqiuti",
+      "lastVerified": "2026-12-18",
+      "fields": {
+        "lineArchitecture": {
+          "value": "BGP 三网中转 + IEPL 专线组合",
+          "shortLabel": "BGP 中转 + IEPL 专线",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "startingPrice": {
+          "value": 22,
+          "display": "月付 ¥22 起（7 折码 HQ66 折后约 ¥15.40/月起）",
+          "currency": "CNY",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "monthlyTraffic": {
+          "value": null,
+          "display": "以官网实时档位为准（待核实）",
+          "status": "待核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "regions": {
+          "value": ["香港", "日本", "新加坡", "美国"],
+          "display": "100+ 主流热门地区节点（冷门小众国家覆盖较少）",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "protocols": {
+          "value": ["Shadowsocks", "Trojan"],
+          "display": "Shadowsocks / Trojan",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "clients": {
+          "value": ["Clash Verge Rev", "Mihomo", "Shadowrocket", "v2rayN"],
+          "display": "Clash Verge Rev、Mihomo、Shadowrocket、v2rayN",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "deviceLimit": {
+          "value": "全平台客户端支持（并发数以官网为准）",
+          "display": "全平台客户端支持（并发数以官网为准）",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "trafficMultiplier": {
+          "value": "以官网节点实时标注为准",
+          "display": "以官网节点实时标注为准",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "aiSupport": {
+          "value": "支持轻办公与日常 AI 查询",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "streamingSupport": {
+          "value": "支持日常高清视频播放",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "targetAudience": {
+          "value": "首次接触机场的新手与轻办公、日常查阅海外资料的性价比用户",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        }
+      },
+      "highlights": [
+        "聚焦 100+ 常见热门地区节点，配置门槛低、上手简单",
+        "配合 7 折优惠码 HQ66 折后约 ¥15.40/月起"
+      ]
+    },
+    {
+      "rank": 10,
+      "id": "shandianshu",
+      "name": "闪电鼠",
+      "enName": "ShanDianShu",
+      "isFeatured": false,
+      "role": "普通收录品牌",
+      "tagline": "IEPL 双入口冗余专线架构，110+ 节点抗单点故障，7 折码折后 ¥15.40/月起",
+      "affiliateUrl": "https://eothvip01.shandianshuaff.com/#/?code=EfJpujr9",
+      "logo": "/brand-logos/shandianshu.webp",
+      "logoType": "官方品牌 WebP Logo（参考自站长关联站点 jichangssr.vip）",
+      "promoCode": "sd88（7 折）",
+      "detailPath": "/brands/shandianshu",
+      "lastVerified": "2026-12-18",
+      "fields": {
+        "lineArchitecture": {
+          "value": "IEPL 双入口冗余专线架构（降低单入口检修或波动风险）",
+          "shortLabel": "IEPL 双入口冗余专线",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "startingPrice": {
+          "value": 22,
+          "display": "月付 ¥22 起（7 折码 sd88 折后约 ¥15.40/月起）",
+          "currency": "CNY",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "monthlyTraffic": {
+          "value": null,
+          "display": "各档位流量明细以官网结算页为准（待核实）",
+          "status": "待核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "regions": {
+          "value": ["香港", "日本", "新加坡", "美国"],
+          "display": "110+ 主流热门地区节点",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "protocols": {
+          "value": ["Shadowsocks", "Trojan"],
+          "display": "Shadowsocks / Trojan",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "clients": {
+          "value": ["Clash Verge Rev", "Mihomo", "FlClash", "Shadowrocket", "v2rayN"],
+          "display": "Clash Verge Rev、Mihomo、FlClash、Shadowrocket、v2rayN",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "deviceLimit": {
+          "value": "全平台客户端支持（并发数以官网为准）",
+          "display": "全平台客户端支持（并发数以官网为准）",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "trafficMultiplier": {
+          "value": "以官网节点实时标注为准",
+          "display": "以官网节点实时标注为准",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "aiSupport": {
+          "value": "支持办公与 AI 工具连接",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "streamingSupport": {
+          "value": "支持 4K 高清流媒体稳定播放",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "targetAudience": {
+          "value": "关注入口冗余容灾、需要稳定办公与 4K 观影主线路的用户",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        }
+      },
+      "highlights": [
+        "双入口冗余设计，单入口维护或波动时可快速切换备用入口",
+        "110+ 节点支持 4K 播放，配合 7 折码 sd88 折后约 ¥15.40/月起"
+      ]
+    },
+    {
+      "rank": 11,
+      "id": "liulianyun",
+      "name": "榴莲云",
+      "enName": "LiuLianYun",
+      "isFeatured": false,
+      "role": "普通收录品牌",
+      "tagline": "IPLC / IEPL 组合专线，120+ 均衡分布节点，侧重高清流媒体与日常浏览",
+      "affiliateUrl": "https://853vip01.liulianyunaff.com/#/?code=cFwn3C3v",
+      "logo": "/brand-logos/liulianyun.webp",
+      "logoType": "官方品牌 WebP Logo（参考自站长关联站点 jichangssr.vip）",
+      "promoCode": "ll88（7 折）",
+      "detailPath": "/brands/liulianyun",
+      "lastVerified": "2026-12-18",
+      "fields": {
+        "lineArchitecture": {
+          "value": "IPLC / IEPL 组合专线架构（120+ 均衡地区节点）",
+          "shortLabel": "IPLC / IEPL 组合专线",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "startingPrice": {
+          "value": 24,
+          "display": "月付 ¥24 起（7 折码 ll88 折后约 ¥16.80/月起）",
+          "currency": "CNY",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "monthlyTraffic": {
+          "value": null,
+          "display": "以官网商店页实时档位为准（待核实）",
+          "status": "待核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "regions": {
+          "value": ["美国", "日本", "新加坡"],
+          "display": "120+ 均衡分布节点（含美国、日本、新加坡等主流地区）",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "protocols": {
+          "value": ["Shadowsocks", "Trojan"],
+          "display": "Shadowsocks / Trojan",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "clients": {
+          "value": ["Clash Verge Rev", "Mihomo", "FlClash", "Shadowrocket", "v2rayN"],
+          "display": "Clash Verge Rev、Mihomo、FlClash、Shadowrocket、v2rayN",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "deviceLimit": {
+          "value": "全平台客户端支持（并发数以官网为准）",
+          "display": "全平台客户端支持（并发数以官网为准）",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "trafficMultiplier": {
+          "value": "以官网节点实时标注为准",
+          "display": "以官网节点实时标注为准",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "aiSupport": {
+          "value": "支持常见美/日/新节点接入 AI 工具",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "streamingSupport": {
+          "value": "节点地区均衡，适合高清流媒体播放",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "targetAudience": {
+          "value": "侧重高清流媒体观看与均衡地区覆盖的日常用户",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        }
+      },
+      "highlights": [
+        "IPLC / IEPL 组合专线，120+ 节点地区分布均衡",
+        "使用 7 折优惠码 ll88 后月付约 ¥16.80 起"
+      ]
+    },
+    {
+      "rank": 12,
+      "id": "shenxing",
+      "name": "神行加速",
+      "enName": "ShenXing",
+      "isFeatured": false,
+      "role": "普通收录品牌",
+      "tagline": "IEPL 智能选路专线，针对移动蜂窝与 Wi-Fi 频繁切换场景优化，100+ 主流节点",
+      "affiliateUrl": "https://fugui0077.shenxingaff.com/#/?code=5L345JjO",
+      "logo": "/brand-logos/shenxing.webp",
+      "logoType": "官方品牌 WebP Logo（参考自站长关联站点 jichangssr.vip）",
+      "promoCode": "sx0077（7 折）",
+      "detailPath": "/brands/shenxing",
+      "lastVerified": "2026-12-18",
+      "fields": {
+        "lineArchitecture": {
+          "value": "IEPL 智能选路专线（针对 4G/5G 蜂窝与 Wi-Fi 切换优化）",
+          "shortLabel": "IEPL 智能选路专线",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "startingPrice": {
+          "value": 23,
+          "display": "月付 ¥23 起（7 折码 sx0077 折后约 ¥16.10/月起）",
+          "currency": "CNY",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "monthlyTraffic": {
+          "value": null,
+          "display": "以官网实时档位为准（待核实）",
+          "status": "待核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "regions": {
+          "value": ["香港", "日本", "新加坡", "美国"],
+          "display": "100+ 主流热门地区节点（冷门地区覆盖有限）",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "protocols": {
+          "value": ["Shadowsocks", "Trojan"],
+          "display": "Shadowsocks / Trojan",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "clients": {
+          "value": ["Clash Verge Rev", "Mihomo", "FlClash", "Shadowrocket", "v2rayN"],
+          "display": "Clash Verge Rev、Mihomo、FlClash、Shadowrocket、v2rayN",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "deviceLimit": {
+          "value": "手机、平板与桌面全平台支持（并发以官网为准）",
+          "display": "手机、平板与桌面全平台支持（并发以官网为准）",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "trafficMultiplier": {
+          "value": "以官网节点实时标注为准",
+          "display": "以官网节点实时标注为准",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "aiSupport": {
+          "value": "支持移动端与桌面端 AI 应用连接",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "streamingSupport": {
+          "value": "支持移动端高清流媒体播放",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        },
+        "targetAudience": {
+          "value": "以手机/平板高频移动通勤为主、注重 Wi-Fi/蜂窝切换流畅度的用户",
+          "status": "已核实",
+          "sourceId": "src-ref-fqjc"
+        }
+      },
+      "highlights": [
+        "针对手机 4G/5G 与 Wi-Fi 频繁切换做 IEPL 智能选路优化",
+        "100+ 主流节点，使用 7 折优惠码 sx0077 后约 ¥16.10/月起"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "schemaVersion": "1.0.0",
+  "updatedAt": "2026-12-18",
+  "coreKeywords": [
+    { "keyword": "梯子推荐", "intent": "综合导航与选购决策", "targetUrl": "/", "role": "主关键词", "topic": "全站首页", "internalTargets": ["/ranking/", "/2026/", "/brands/edgenova", "/compare/"], "conflict": false },
+    { "keyword": "梯子推荐榜", "intent": "榜单排序与筛选对比", "targetUrl": "/ranking/", "role": "主关键词", "topic": "排行榜", "internalTargets": ["/brands/edgenova", "/compare/all-12-brands", "/price/"], "conflict": false },
+    { "keyword": "2026梯子推荐", "intent": "2026年度选购与品牌清单", "targetUrl": "/2026/", "role": "主关键词", "topic": "年度专题", "internalTargets": ["/ranking/", "/2027/", "/brands/edgenova", "/knowledge/line-architecture-guide"], "conflict": false },
+    { "keyword": "2027梯子推荐", "intent": "2027新年度趋势与选购展望", "targetUrl": "/2027/", "role": "主关键词", "topic": "年度专题", "internalTargets": ["/2026/", "/ranking/", "/stable/"], "conflict": false }
+  ],
+  "extendedKeywords": [
+    { "keyword": "稳定梯子推荐", "intent": "晚高峰稳定性与容灾选型", "targetUrl": "/stable/", "role": "主关键词", "topic": "稳定性专题", "internalTargets": ["/knowledge/why-slower-at-night", "/brands/edgenova", "/brands/shandianshu"], "conflict": false },
+    { "keyword": "便宜梯子推荐", "intent": "低预算月付方案与成本对比", "targetUrl": "/price/", "role": "主关键词", "topic": "价格与成本", "internalTargets": ["/brands/kuaili", "/brands/kexinyun", "/price/per-gb-cost"], "conflict": false },
+    { "keyword": "性价比梯子推荐", "intent": "单位流量性价比选型", "targetUrl": "/price/cost-effective-guide", "role": "主关键词", "topic": "选购与价格", "internalTargets": ["/price/", "/brands/jilianyun", "/brands/sujie"], "conflict": false },
+    { "keyword": "梯子品牌推荐", "intent": "12家品牌独立档案总览", "targetUrl": "/brands/", "role": "主关键词", "topic": "品牌档案", "internalTargets": ["/brands/edgenova", "/brands/jilianyun", "/brands/guangnianti"], "conflict": false },
+    { "keyword": "梯子排行榜", "intent": "12家品牌综合对比总表", "targetUrl": "/compare/all-12-brands", "role": "辅助关键词", "topic": "品牌对比", "internalTargets": ["/ranking/", "/compare/"], "conflict": false },
+    { "keyword": "梯子哪个好", "intent": "品牌横向优缺点对比", "targetUrl": "/compare/", "role": "主关键词", "topic": "品牌对比", "internalTargets": ["/compare/edgenova-vs-jilianyun", "/compare/all-12-brands"], "conflict": false },
+    { "keyword": "梯子怎么选", "intent": "新手从零购买与配置教程", "targetUrl": "/beginner/", "role": "主关键词", "topic": "新手选购", "internalTargets": ["/clients/", "/price/", "/ranking/"], "conflict": false },
+    { "keyword": "梯子价格对比", "intent": "每GB成本与不同周期折算", "targetUrl": "/price/per-gb-cost", "role": "主关键词", "topic": "选购与价格", "internalTargets": ["/price/", "/price/billing-cycles"], "conflict": false },
+    { "keyword": "梯子套餐推荐", "intent": "60GB/100GB/150GB/300GB档位选择", "targetUrl": "/price/traffic-tiers-guide", "role": "主关键词", "topic": "选购与价格", "internalTargets": ["/price/low-traffic-guide", "/price/multi-device-plans"], "conflict": false },
+    { "keyword": "梯子线路区别", "intent": "直连/BGP/IEPL/IPLC架构差异", "targetUrl": "/knowledge/line-architecture-guide", "role": "主关键词", "topic": "线路技术", "internalTargets": ["/knowledge/iepl-vs-iplc", "/knowledge/bgp-and-transit"], "conflict": false }
+  ],
+  "technicalKeywords": [
+    { "keyword": "IEPL 专线", "intent": "IEPL原理、优势与局限科普", "targetUrl": "/knowledge/what-is-iepl", "role": "主关键词", "topic": "线路技术", "internalTargets": ["/knowledge/iepl-vs-iplc", "/brands/sujie"], "conflict": false },
+    { "keyword": "IPLC 专线", "intent": "IPLC与IEPL技术区别解析", "targetUrl": "/knowledge/iepl-vs-iplc", "role": "主关键词", "topic": "线路技术", "internalTargets": ["/knowledge/what-is-iepl", "/brands/edgenova"], "conflict": false },
+    { "keyword": "BGP 中转", "intent": "BGP多线入口与出口工作机制", "targetUrl": "/knowledge/bgp-and-transit", "role": "主关键词", "topic": "线路技术", "internalTargets": ["/knowledge/direct-vs-transit", "/brands/jilianyun"], "conflict": false },
+    { "keyword": "直连线路", "intent": "直连与中转线路对比", "targetUrl": "/knowledge/direct-vs-transit", "role": "主关键词", "topic": "线路技术", "internalTargets": ["/knowledge/bgp-and-transit", "/knowledge/dedicated-vs-public"], "conflict": false },
+    { "keyword": "专线网络", "intent": "专线与普通公网线路差异", "targetUrl": "/knowledge/dedicated-vs-public", "role": "主关键词", "topic": "线路技术", "internalTargets": ["/knowledge/line-architecture-guide", "/knowledge/how-to-verify-line-claims"], "conflict": false },
+    { "keyword": "网络延迟", "intent": "延迟、抖动与丢包率原理", "targetUrl": "/knowledge/latency-jitter-packet-loss", "role": "主关键词", "topic": "线路技术", "internalTargets": ["/speed/", "/troubleshooting/node-timeout"], "conflict": false },
+    { "keyword": "网络抖动", "intent": "抖动对实时交互与SSH影响", "targetUrl": "/knowledge/latency-jitter-packet-loss", "role": "辅助关键词", "topic": "线路技术", "internalTargets": ["/stable/", "/knowledge/why-slower-at-night"], "conflict": false },
+    { "keyword": "丢包率", "intent": "丢包触发TCP重传与排查", "targetUrl": "/troubleshooting/node-timeout", "role": "辅助关键词", "topic": "故障排查", "internalTargets": ["/knowledge/latency-jitter-packet-loss", "/troubleshooting/cannot-connect"], "conflict": false },
+    { "keyword": "流量倍率", "intent": "1x/2x倍率含义与有效流量折算", "targetUrl": "/knowledge/traffic-multiplier", "role": "主关键词", "topic": "线路技术", "internalTargets": ["/price/", "/brands/edgenova"], "conflict": false },
+    { "keyword": "节点地区", "intent": "香港/日本/新加坡/美国选区指南", "targetUrl": "/knowledge/region-selection", "role": "主关键词", "topic": "线路技术", "internalTargets": ["/brands/edgenova", "/brands/kexinyun"], "conflict": false }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "schemaVersion": "1.1.0",
+  "note": "套餐基础价格与流量数据已结合站长关联参考站 fanqiangjichang.cc 与 jichangssr.vip 核实更新；7–12 号品牌因官网按实时档位展示流量，流量字段保留待核实并支持计算器自由试算。",
+  "plans": [
+    {
+      "brandId": "edgenova",
+      "brandName": "边缘节点",
+      "planName": "极界·标准套餐（8折码 xk808 折后约 ¥17.6）",
+      "billingCycle": "月付 / 限时年付 ¥89 / 不限时 ¥168(200GB)",
+      "priceCny": 22,
+      "trafficGb": 120,
+      "deviceLimit": "不限同时在线设备",
+      "status": "已核实",
+      "sourceId": "src-ref-fqjc"
+    },
+    {
+      "brandId": "jilianyun",
+      "brandName": "极连云",
+      "planName": "极连云·基础套餐（另含 200GB ¥32 / 500GB ¥61 / 1TB ¥122）",
+      "billingCycle": "月付 / 年付 ¥172.8 起 / 不限时 ¥399(600GB)",
+      "priceCny": 18,
+      "trafficGb": 100,
+      "deviceLimit": "不限同时使用客户端",
+      "status": "已核实",
+      "sourceId": "src-ref-fqjc"
+    },
+    {
+      "brandId": "guangnianti",
+      "brandName": "光年梯",
+      "planName": "光年梯 入门版（另含 220GB ¥34 / 450GB ¥68 / 独享 ¥680）",
+      "billingCycle": "月付 / 年付 ¥172.8 起 / 限时年付 ¥89(50GB)",
+      "priceCny": 18,
+      "trafficGb": 110,
+      "deviceLimit": "不限同时在线客户端",
+      "status": "已核实",
+      "sourceId": "src-ref-fqjc"
+    },
+    {
+      "brandId": "sujie",
+      "brandName": "速界",
+      "planName": "极速版（另含 300GB ¥50 / 600GB ¥100 / 1200GB ¥200）",
+      "billingCycle": "月付 ¥25 / 季付 ¥71 / 半年付 ¥135 / 年付 ¥255",
+      "priceCny": 25,
+      "trafficGb": 150,
+      "deviceLimit": "不限同时在线设备（含 PS/Xbox）",
+      "status": "已核实",
+      "sourceId": "src-ref-fqjc"
+    },
+    {
+      "brandId": "kuaili",
+      "brandName": "快狸",
+      "planName": "月猩小包（另含 100GB ¥22 / 250GB ¥35 / 500GB ¥95）",
+      "billingCycle": "月付",
+      "priceCny": 15,
+      "trafficGb": 50,
+      "deviceLimit": "不限同时在线设备",
+      "status": "已核实",
+      "sourceId": "src-ref-fqjc"
+    },
+    {
+      "brandId": "kexinyun",
+      "brandName": "可信云",
+      "planName": "月付小流量包（另含 150GB ¥25 / 300GB ¥50 / 600GB ¥100）",
+      "billingCycle": "月付 ¥15 起 / 年付 ¥96",
+      "priceCny": 15,
+      "trafficGb": 60,
+      "deviceLimit": "全平台支持",
+      "status": "已核实",
+      "sourceId": "src-ref-fqjc"
+    },
+    {
+      "brandId": "yunjiexian",
+      "brandName": "云界线",
+      "planName": "IEPL 基础方案（7折码 yjx888 折后 ¥15.40 起）",
+      "billingCycle": "月付 ¥22 起",
+      "priceCny": 22,
+      "trafficGb": null,
+      "deviceLimit": "全平台支持",
+      "status": "已核实",
+      "sourceId": "src-ref-fqjc"
+    },
+    {
+      "brandId": "dalaoyun",
+      "brandName": "大佬云",
+      "planName": "多线 IEPL 起步档（7折码 dly88 折后 ¥16.10 起）",
+      "billingCycle": "月付 ¥23 起",
+      "priceCny": 23,
+      "trafficGb": null,
+      "deviceLimit": "支持多终端家庭共享",
+      "status": "已核实",
+      "sourceId": "src-ref-fqjc"
+    },
+    {
+      "brandId": "huanqiuti",
+      "brandName": "环球梯",
+      "planName": "BGP+IEPL 入门档（7折码 HQ66 折后 ¥15.40 起）",
+      "billingCycle": "月付 ¥22 起",
+      "priceCny": 22,
+      "trafficGb": null,
+      "deviceLimit": "全平台支持",
+      "status": "已核实",
+      "sourceId": "src-ref-fqjc"
+    },
+    {
+      "brandId": "shandianshu",
+      "brandName": "闪电鼠",
+      "planName": "IEPL 双入口主线档（7折码 sd88 折后 ¥15.40 起）",
+      "billingCycle": "月付 ¥22 起",
+      "priceCny": 22,
+      "trafficGb": null,
+      "deviceLimit": "全平台支持",
+      "status": "已核实",
+      "sourceId": "src-ref-fqjc"
+    },
+    {
+      "brandId": "liulianyun",
+      "brandName": "榴莲云",
+      "planName": "IPLC/IEPL 组合档（7折码 ll88 折后 ¥16.80 起）",
+      "billingCycle": "月付 ¥24 起",
+      "priceCny": 24,
+      "trafficGb": null,
+      "deviceLimit": "全平台支持",
+      "status": "已核实",
+      "sourceId": "src-ref-fqjc"
+    },
+    {
+      "brandId": "shenxing",
+      "brandName": "神行加速",
+      "planName": "IEPL 智能选路档（7折码 sx0077 折后 ¥16.10 起）",
+      "billingCycle": "月付 ¥23 起",
+      "priceCny": 23,
+      "trafficGb": null,
+      "deviceLimit": "手机/平板/桌面全平台支持",
+      "status": "已核实",
+      "sourceId": "src-ref-fqjc"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "1.0.0",
+  "regions": [
+    {
+      "code": "HK",
+      "name": "香港节点",
+      "typicalRole": "亚太最低物理延迟核心枢纽",
+      "physicalDistanceNote": "华南用户物理距离最近，适合日常网页、高频交互与低延迟开发",
+      "watchOut": "部分 AI 服务对香港 IP 有限制，需配合分流规则或切换至日/新/美节点"
+    },
+    {
+      "code": "JP",
+      "name": "日本节点",
+      "typicalRole": "东亚综合均衡枢纽",
+      "physicalDistanceNote": "兼顾较低延迟与较高的跨太平洋回程带宽容量",
+      "watchOut": "不同入口城市（华东/华南）到东京/大阪延迟差异明显，晚高峰需观察丢包"
+    },
+    {
+      "code": "SG",
+      "name": "新加坡节点",
+      "typicalRole": "东南亚及 AI/流媒体常用枢纽",
+      "physicalDistanceNote": "华南出发延迟适中，国际海底光缆汇聚密集",
+      "watchOut": "北方宽带直连或绕行路径下延迟可能高于日本"
+    },
+    {
+      "code": "US",
+      "name": "美国节点",
+      "typicalRole": "北美服务、AI 原生访问与大容量下载",
+      "physicalDistanceNote": "跨太平洋物理距离决定基础 RTT 较高（通常百毫秒级以上）",
+      "watchOut": "高 RTT 下单线程吞吐受 TCP 窗口影响，建议配合 BBR 与多线程工具"
+    },
+    {
+      "code": "TW",
+      "name": "台湾节点",
+      "typicalRole": "华语流媒体与低延迟备用枢纽",
+      "physicalDistanceNote": "对福建、广东及华东地区延迟表现友好",
+      "watchOut": "部分商家台湾节点数量较少，晚高峰易出现负载集中"
+    }
+  ]
+}

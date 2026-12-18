@@ -1,0 +1,83 @@
+﻿url,status,redirected,canonical,title,desc_len,h1_count,has_jsonld,missing_alt,main_cjk,inbound_total,inbound_main,outbound_total,in_sitemap
+"/",200,false,"https://tizispeed.blog/","梯子推荐 2026-2027｜梯子极速",51,1,true,0,3699,82,0,111,true
+"/2026/",200,false,"https://tizispeed.blog/2026/","2026-2027 梯子推荐：年度选购专题、12 家品牌排行榜与线路决策指南｜梯子极速",71,1,true,0,1568,413,167,95,true
+"/ranking/",200,false,"https://tizispeed.blog/ranking/","梯子推荐榜：12 家主流品牌全面对比与核验档案｜梯子极速",70,1,true,0,1437,420,174,95,true
+"/price/",200,false,"https://tizispeed.blog/price/","梯子价格与流量成本对比：每 GB 成本核算与计算器｜梯子极速",53,1,true,0,1164,349,103,65,true
+"/stable/",200,false,"https://tizispeed.blog/stable/","稳定梯子如何选择：五维评估法与晚高峰验证指南｜梯子极速",55,1,true,0,975,335,89,58,true
+"/brands/",200,false,"https://tizispeed.blog/brands/","12 家梯子品牌完整档案库｜梯子极速",77,1,true,0,595,328,82,78,true
+"/clients/",200,false,"https://tizispeed.blog/clients/","多端梯子客户端选择与配置教程库｜梯子极速",65,1,true,0,590,333,87,63,true
+"/knowledge/",200,false,"https://tizispeed.blog/knowledge/","速度与线路知识库：网络架构、延迟与选区科普｜梯子极速",59,1,true,0,830,246,0,66,true
+"/search",200,false,"https://tizispeed.blog/search","站内全文搜索｜梯子极速",72,1,true,0,284,164,0,54,true
+"/compare/",200,false,"https://tizispeed.blog/compare/","品牌横向对比中心：多维度参数对照与专题拆解｜梯子极速",62,1,true,0,953,86,4,69,true
+"/brands/edgenova",200,false,"https://tizispeed.blog/brands/edgenova","边缘节点深度评测（EdgeNova）：全线 IPLC 专线、1x 倍率与多端体验全面分析｜梯子极速",92,1,true,0,3201,370,288,77,true
+"/brands/jilianyun",200,false,"https://tizispeed.blog/brands/jilianyun","极连云评测与品牌档案：IPLC 专线与 BGP 架构核验｜梯子极速",73,1,true,0,1216,121,121,58,true
+"/brands/guangnianti",200,false,"https://tizispeed.blog/brands/guangnianti","光年梯评测与品牌档案：IPLC 线路与独享线路选项分析｜梯子极速",68,1,true,0,1179,110,110,58,true
+"/knowledge/region-selection",200,false,"https://tizispeed.blog/knowledge/region-selection","机场节点地区如何选择？香港、日本、新加坡、美国怎么选？｜梯子极速",58,1,true,0,638,6,6,54,true
+"/brands/sujie",200,false,"https://tizispeed.blog/brands/sujie","速界评测与品牌档案：IEPL 线路与多档流量阶梯解析｜梯子极速",66,1,true,0,955,26,26,59,true
+"/brands/kuaili",200,false,"https://tizispeed.blog/brands/kuaili","快狸评测与品牌档案：BGP 网络与专线备份冗余机制｜梯子极速",60,1,true,0,923,29,29,58,true
+"/brands/kexinyun",200,false,"https://tizispeed.blog/brands/kexinyun","可信云评测与品牌档案：IEPL 专线、流量刷新与 AI 适用性｜梯子极速",66,1,true,0,948,26,26,58,true
+"/brands/yunjiexian",200,false,"https://tizispeed.blog/brands/yunjiexian","云界线评测与品牌档案：IEPL 线路与周期优惠规则核验｜梯子极速",64,1,true,0,906,14,14,59,true
+"/brands/dalaoyun",200,false,"https://tizispeed.blog/brands/dalaoyun","大佬云评测与品牌档案：IEPL 与 BGP 多线路容灾架构｜梯子极速",65,1,true,0,997,21,21,58,true
+"/brands/huanqiuti",200,false,"https://tizispeed.blog/brands/huanqiuti","环球梯评测与品牌档案：BGP 中转与 IEPL 专线混合方案｜梯子极速",68,1,true,0,920,12,12,58,true
+"/brands/shandianshu",200,false,"https://tizispeed.blog/brands/shandianshu","闪电鼠评测与品牌档案：IEPL 线路与双入口架构解析｜梯子极速",64,1,true,0,971,16,16,58,true
+"/brands/liulianyun",200,false,"https://tizispeed.blog/brands/liulianyun","榴莲云评测与品牌档案：IPLC/IEPL 线路与设备限制核验｜梯子极速",68,1,true,0,904,15,15,58,true
+"/brands/shenxing",200,false,"https://tizispeed.blog/brands/shenxing","神行加速评测与品牌档案：IEPL 线路与智能选路策略｜梯子极速",64,1,true,0,971,15,15,58,true
+"/2027/",200,false,"https://tizispeed.blog/2027/","2027 梯子推荐：新年度选购展望、协议演进与风险控制｜梯子极速",54,1,true,0,1059,165,83,60,true
+"/faq/",200,false,"https://tizispeed.blog/faq/","常见问题 FAQ：梯子推荐、选购、线路与使用全解答｜梯子极速",70,1,true,0,1099,164,82,55,true
+"/knowledge/line-architecture-guide",200,false,"https://tizispeed.blog/knowledge/line-architecture-guide","梯子线路架构完整指南：直连、BGP 中转、IEPL 与 IPLC 深度解析｜梯子极速",78,1,true,0,1988,89,89,81,true
+"/clients/windows-clash-verge-rev",200,false,"https://tizispeed.blog/clients/windows-clash-verge-rev","Windows 梯子客户端选择与 Clash Verge Rev 使用教程｜梯子极速",71,1,true,0,653,90,90,54,true
+"/beginner/",200,false,"https://tizispeed.blog/beginner/","新手购买梯子完整教程：从选型、月付下单到客户端导入｜梯子极速",49,1,true,0,909,89,7,62,true
+"/tutorials/",200,false,"https://tizispeed.blog/tutorials/","使用教程与分流配置专栏｜梯子极速",46,1,true,0,339,82,0,59,true
+"/troubleshooting/",200,false,"https://tizispeed.blog/troubleshooting/","梯子故障排查手册：连接不上、节点超时与 DNS 异常｜梯子极速",46,1,true,0,628,83,1,62,true
+"/about/",200,false,"https://tizispeed.blog/about/","关于梯子极速 (tizispeed.blog)｜梯子极速",50,1,true,0,499,82,0,54,true
+"/about/privacy",200,false,"https://tizispeed.blog/about/privacy","隐私政策｜梯子极速",58,1,true,0,402,82,0,54,true
+"/about/terms",200,false,"https://tizispeed.blog/about/terms","服务条款｜梯子极速",48,1,true,0,412,82,0,54,true
+"/about/disclaimer",200,false,"https://tizispeed.blog/about/disclaimer","免责声明｜梯子极速",54,1,true,0,449,82,0,54,true
+"/about/correction",200,false,"https://tizispeed.blog/about/correction","内容纠错与核验反馈｜梯子极速",48,1,true,0,418,82,0,54,true
+"/about/updates",200,false,"https://tizispeed.blog/about/updates","网站与品牌数据库更新记录｜梯子极速",50,1,true,0,437,83,1,54,true
+"/compare/all-12-brands",200,false,"https://tizispeed.blog/compare/all-12-brands","12 家梯子品牌综合对比：定位、线路架构与核验焦点总表｜梯子极速",51,1,true,0,1140,4,4,69,true
+"/price/cost-effective-guide",200,false,"https://tizispeed.blog/price/cost-effective-guide","高性价比梯子如何选择？平衡专线稳定性与每 GB 成本｜梯子极速",54,1,true,0,609,2,2,70,true
+"/price/low-traffic-guide",200,false,"https://tizispeed.blog/price/low-traffic-guide","低流量用户应该选择什么套餐？轻度日常与备用方案指南｜梯子极速",52,1,true,0,585,2,2,65,true
+"/price/traffic-tiers-guide",200,false,"https://tizispeed.blog/price/traffic-tiers-guide","60GB、100GB、150GB 和 300GB 套餐怎么选？按真实用量匹配｜梯子极速",67,1,true,0,532,4,4,67,true
+"/price/billing-cycles",200,false,"https://tizispeed.blog/price/billing-cycles","月付、季付、半年付和年付有什么区别？首次购买周期策略｜梯子极速",41,1,true,0,573,3,3,58,true
+"/price/per-gb-cost",200,false,"https://tizispeed.blog/price/per-gb-cost","如何计算每 GB 流量成本？把节点倍率与优惠码算进去｜梯子极速",50,1,true,0,504,5,5,62,true
+"/price/multi-device-plans",200,false,"https://tizispeed.blog/price/multi-device-plans","多设备用户如何选择套餐？设备并发限制与客户端配置要点｜梯子极速",50,1,true,0,587,3,3,64,true
+"/price/pre-purchase-checklist",200,false,"https://tizispeed.blog/price/pre-purchase-checklist","梯子购买前需要检查哪些条款？6 项必核防踩坑清单｜梯子极速",54,1,true,0,558,4,4,59,true
+"/knowledge/traffic-multiplier",200,false,"https://tizispeed.blog/knowledge/traffic-multiplier","线路倍率 1x 是什么意思？高倍率节点如何影响套餐成本？｜梯子极速",58,1,true,0,515,6,6,54,true
+"/speed/",200,false,"https://tizispeed.blog/speed/","速度实验室：影响梯子真实速度的底层指标与观测方法｜梯子极速",51,1,true,0,803,1,1,63,true
+"/knowledge/why-slower-at-night",200,false,"https://tizispeed.blog/knowledge/why-slower-at-night","为什么晚上网络会变慢？同一节点为何不同宽带体验不同？｜梯子极速",57,1,true,0,646,8,8,54,true
+"/troubleshooting/node-timeout",200,false,"https://tizispeed.blog/troubleshooting/node-timeout","梯子连接不上、节点超时与有节点却无法使用怎么办？｜梯子极速",65,1,true,0,573,7,7,54,true
+"/clients/macos-guide",200,false,"https://tizispeed.blog/clients/macos-guide","Mac 梯子客户端选择与 macOS 网络代理设置指南｜梯子极速",63,1,true,0,551,7,7,54,true
+"/clients/ios-shadowrocket",200,false,"https://tizispeed.blog/clients/ios-shadowrocket","iPhone 梯子客户端选择与 Shadowrocket 配置教程｜梯子极速",69,1,true,0,627,7,7,54,true
+"/clients/android-guide",200,false,"https://tizispeed.blog/clients/android-guide","安卓梯子客户端选择与订阅导入教程｜梯子极速",47,1,true,0,565,4,4,54,true
+"/clients/clash-verge-rev-guide",200,false,"https://tizispeed.blog/clients/clash-verge-rev-guide","Clash Verge Rev 完整使用教程：内核切换、TUN 模式与分流规则｜梯子极速",70,1,true,0,614,3,3,60,true
+"/clients/windows-subscription",200,false,"https://tizispeed.blog/clients/windows-subscription","Windows 订阅导入和更新教程：一键导入与手动更新步骤｜梯子极速",58,1,true,0,557,2,2,60,true
+"/clients/mac-client-selection",200,false,"https://tizispeed.blog/clients/mac-client-selection","Mac 梯子客户端选择指南：Apple Silicon 与 Intel 机型对比｜梯子极速",73,1,true,0,494,1,1,59,true
+"/clients/ios-subscription-faq",200,false,"https://tizispeed.blog/clients/ios-subscription-faq","iOS 订阅配置与常见问题：Shadowrocket 更新失败与分流设置｜梯子极速",63,1,true,0,542,1,1,59,true
+"/tutorials/rules-global-tun",200,false,"https://tizispeed.blog/tutorials/rules-global-tun","规则模式、全局模式和 TUN 模式有什么区别？｜梯子极速",57,1,true,0,633,11,11,54,true
+"/knowledge/latency-jitter-packet-loss",200,false,"https://tizispeed.blog/knowledge/latency-jitter-packet-loss","延迟、丢包和抖动有什么区别？哪个更影响使用体验？｜梯子极速",69,1,true,0,581,9,9,54,true
+"/knowledge/iepl-vs-iplc",200,false,"https://tizispeed.blog/knowledge/iepl-vs-iplc","IEPL 和 IPLC 有什么区别？选购专线梯子必看｜梯子极速",57,1,true,0,605,8,8,54,true
+"/knowledge/bgp-and-transit",200,false,"https://tizispeed.blog/knowledge/bgp-and-transit","BGP 网络是什么？中转线路和专线有什么区别？｜梯子极速",58,1,true,0,570,11,11,54,true
+"/knowledge/what-is-iepl",200,false,"https://tizispeed.blog/knowledge/what-is-iepl","IEPL 专线是什么？原理、优势与实际使用限制全解析｜梯子极速",55,1,true,0,769,5,5,68,true
+"/knowledge/direct-vs-transit",200,false,"https://tizispeed.blog/knowledge/direct-vs-transit","直连线路和中转线路有什么区别？跨境连接路径对比｜梯子极速",45,1,true,0,672,2,2,61,true
+"/knowledge/dedicated-vs-public",200,false,"https://tizispeed.blog/knowledge/dedicated-vs-public","专线和普通公网线路有什么区别？为什么价格差这么多？｜梯子极速",52,1,true,0,675,3,3,62,true
+"/knowledge/how-to-verify-line-claims",200,false,"https://tizispeed.blog/knowledge/how-to-verify-line-claims","如何判断线路宣传是否可信？四步避坑核验法｜梯子极速",54,1,true,0,638,6,6,58,true
+"/knowledge/isp-differences",200,false,"https://tizispeed.blog/knowledge/isp-differences","不同宽带环境为什么会影响连接体验？电信、联通、移动差异解析｜梯子极速",55,1,true,0,663,4,4,62,true
+"/compare/edgenova-vs-jilianyun",200,false,"https://tizispeed.blog/compare/edgenova-vs-jilianyun","边缘节点与极连云对比：IEPL/IPLC 口径与 BGP 协同差异｜梯子极速",49,1,true,0,696,3,3,56,true
+"/compare/edgenova-vs-guangnianti",200,false,"https://tizispeed.blog/compare/edgenova-vs-guangnianti","边缘节点与光年梯对比：标准专线与独享线路选型边界｜梯子极速",47,1,true,0,585,3,3,56,true
+"/compare/edgenova-vs-sujie",200,false,"https://tizispeed.blog/compare/edgenova-vs-sujie","边缘节点与速界对比：主推专线与多档流量梯度选择｜梯子极速",50,1,true,0,560,2,2,56,true
+"/compare/edgenova-vs-kuaili",200,false,"https://tizispeed.blog/compare/edgenova-vs-kuaili","边缘节点与快狸对比：专线架构与 BGP+专线备份取舍｜梯子极速",55,1,true,0,522,2,2,56,true
+"/compare/jilianyun-vs-guangnianti",200,false,"https://tizispeed.blog/compare/jilianyun-vs-guangnianti","极连云与光年梯对比：同为 IPLC 方向的产品侧重差异｜梯子极速",54,1,true,0,451,3,3,56,true
+"/compare/sujie-vs-kexinyun",200,false,"https://tizispeed.blog/compare/sujie-vs-kexinyun","速界与可信云对比：多档流量控制与 AI/流媒体刷新机制｜梯子极速",58,1,true,0,515,3,3,56,true
+"/compare/kuaili-vs-yunjiexian",200,false,"https://tizispeed.blog/compare/kuaili-vs-yunjiexian","快狸与云界线对比：BGP+备份与纯 IEPL 周期优惠策略｜梯子极速",56,1,true,0,464,5,5,56,true
+"/compare/dalaoyun-vs-huanqiuti",200,false,"https://tizispeed.blog/compare/dalaoyun-vs-huanqiuti","大佬云与环球梯对比：多线路容灾与跨洲中转混合｜梯子极速",56,1,true,0,497,3,3,56,true
+"/compare/shandianshu-vs-liulianyun",200,false,"https://tizispeed.blog/compare/shandianshu-vs-liulianyun","闪电鼠与榴莲云对比：双入口 IEPL 与 IPLC/IEPL 多协议｜梯子极速",50,1,true,0,461,3,3,56,true
+"/compare/liulianyun-vs-shenxing",200,false,"https://tizispeed.blog/compare/liulianyun-vs-shenxing","榴莲云与神行加速对比：IPLC/IEPL 组合专线 vs 移动端智能选路｜梯子极速",58,1,true,0,727,1,1,63,true
+"/compare/kexinyun-vs-dalaoyun",200,false,"https://tizispeed.blog/compare/kexinyun-vs-dalaoyun","可信云与大佬云对比：隐私无日志 IEPL vs 多线多端家庭共享｜梯子极速",64,1,true,0,610,1,1,60,true
+"/troubleshooting/dns-and-split-issues",200,false,"https://tizispeed.blog/troubleshooting/dns-and-split-issues","DNS 异常怎么排查？为什么有些网站无法打开？｜梯子极速",50,1,true,0,516,4,4,54,true
+"/troubleshooting/subscription-failed",200,false,"https://tizispeed.blog/troubleshooting/subscription-failed","订阅更新失败怎么办？常见报错与安全处理方式｜梯子极速",71,1,true,0,539,7,7,54,true
+"/troubleshooting/mobile-ok-pc-fail",200,false,"https://tizispeed.blog/troubleshooting/mobile-ok-pc-fail","为什么手机可以连接电脑不行？跨端差异排查指南｜梯子极速",62,1,true,0,562,6,6,54,true
+"/troubleshooting/cannot-connect",200,false,"https://tizispeed.blog/troubleshooting/cannot-connect","梯子连接不上怎么办？从本地网络到节点状态的五步排查｜梯子极速",49,1,true,0,617,1,1,59,true
+"/troubleshooting/evening-peak-slowdown",200,false,"https://tizispeed.blog/troubleshooting/evening-peak-slowdown","晚高峰速度下降如何分析？定位出口拥塞与节点负载｜梯子极速",54,1,true,0,567,3,3,63,true
+"/troubleshooting/nodes-ok-no-internet",200,false,"https://tizispeed.blog/troubleshooting/nodes-ok-no-internet","节点显示正常却无法访问网络怎么办？代理接管与 DNS 修复｜梯子极速",39,1,true,0,536,2,2,60,true
+"/troubleshooting/isp-troubleshooting",200,false,"https://tizispeed.blog/troubleshooting/isp-troubleshooting","不同宽带连接体验差异如何排查？电信/联通/移动对照方法｜梯子极速",49,1,true,0,566,4,4,62,true

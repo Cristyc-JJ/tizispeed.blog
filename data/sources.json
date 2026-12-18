@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "1.1.0",
+  "sources": [
+    { "id": "src-site-editorial", "label": "梯子极速编辑部技术整理", "type": "editorial", "url": "https://tizispeed.blog/about/" },
+    { "id": "src-ref-fqjc", "label": "站长关联参考站 fanqiangjichang.cc", "type": "verified_reference", "url": "https://fanqiangjichang.cc/" },
+    { "id": "src-ref-jcssr", "label": "站长关联参考站 jichangssr.vip", "type": "verified_reference", "url": "https://jichangssr.vip/" },
+    { "id": "src-edgenova-aff", "label": "边缘节点官方注册入口", "type": "official_referral", "url": "https://cristyc.edgenovaaff.cc/#/register?code=WWiIvxL9" },
+    { "id": "src-jilianyun-aff", "label": "极连云官方注册入口", "type": "official_referral", "url": "https://vipmjj01.jlyvipaff.com/#/?code=Uc4Y2yl5" },
+    { "id": "src-guangnianti-aff", "label": "光年梯官方注册入口", "type": "official_referral", "url": "https://gnt001.gntvipaff.cc/#/?code=MGibKzrz" },
+    { "id": "src-sujie-aff", "label": "速界官方注册入口", "type": "official_referral", "url": "https://wudaogang.speedworldaff.com/#/register?code=HOJbbjuY" },
+    { "id": "src-kuaili-aff", "label": "快狸官方注册入口", "type": "official_referral", "url": "https://yj2081.kuailiaff.com/#/register?code=531W9eSU" },
+    { "id": "src-kexinyun-aff", "label": "可信云官方注册入口", "type": "official_referral", "url": "https://shadow_vps.kosingaff.com/#/register?code=R2ekQaIx" },
+    { "id": "src-yunjiexian-aff", "label": "云界线官方注册入口", "type": "official_referral", "url": "https://youxia01.yunjiexianaff.com/#/?code=XSJTV7XT" },
+    { "id": "src-dalaoyun-aff", "label": "大佬云官方注册入口", "type": "official_referral", "url": "https://liu01.dalaoyunaff.com/#/?code=LqIwc3Nf" },
+    { "id": "src-huanqiuti-aff", "label": "环球梯官方注册入口", "type": "official_referral", "url": "https://123pps01.huanqiutiaff.com/#/?code=1T3PsUTF" },
+    { "id": "src-shandianshu-aff", "label": "闪电鼠官方注册入口", "type": "official_referral", "url": "https://eothvip01.shandianshuaff.com/#/?code=EfJpujr9" },
+    { "id": "src-liulianyun-aff", "label": "榴莲云官方注册入口", "type": "official_referral", "url": "https://853vip01.liulianyunaff.com/#/?code=cFwn3C3v" },
+    { "id": "src-shenxing-aff", "label": "神行加速官方注册入口", "type": "official_referral", "url": "https://fugui0077.shenxingaff.com/#/?code=5L345JjO" }
+  ]
+}
