@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { computed } from 'vue'
 import brandsData from '../data/brands.json'
+import { setRandomAffiliateHref } from '../utils/affiliate'
 
 const featuredBrands = computed(() => brandsData.brands.slice(0, 6))
 
@@ -44,6 +45,8 @@ const getProsCons = (id: string) => {
                 target="_blank"
                 rel="sponsored nofollow noopener noreferrer"
                 class="fj-btn fj-btn--primary fj-btn--sm"
+                @pointerdown="setRandomAffiliateHref($event, b)"
+                @click="setRandomAffiliateHref($event, b)"
               >
                 官方注册
               </a>

@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { computed } from 'vue'
 import brandsData from '../data/brands.json'
+import { setRandomAffiliateHref } from '../utils/affiliate'
 
 interface TocItem {
   level: number
@@ -85,6 +86,8 @@ const latestArticles = [
           target="_blank"
           rel="sponsored nofollow noopener noreferrer"
           class="fj-btn fj-btn--primary fj-btn--sm"
+          @pointerdown="setRandomAffiliateHref($event, pole)"
+          @click="setRandomAffiliateHref($event, pole)"
         >
           官方注册
         </a>

@@ -4,7 +4,7 @@
     { "id": "src-site-editorial", "label": "梯子极速编辑部技术整理", "type": "editorial", "url": "https://tizispeed.blog/about/" },
     { "id": "src-ref-fqjc", "label": "站长关联参考站 fanqiangjichang.cc", "type": "verified_reference", "url": "https://fanqiangjichang.cc/" },
     { "id": "src-ref-jcssr", "label": "站长关联参考站 jichangssr.vip", "type": "verified_reference", "url": "https://jichangssr.vip/" },
-    { "id": "src-edgenova-aff", "label": "边缘节点官方注册入口", "type": "official_referral", "url": "https://cristyc.edgenovaaff.cc/#/register?code=WWiIvxL9" },
+    { "id": "src-edgenova-aff", "label": "边缘节点官方注册入口（随机分流）", "type": "official_referral", "url": "https://vip02.edgenovaaff.cc/#/register?code=WWiIvxL9", "urls": ["https://vip02.edgenovaaff.cc/#/register?code=WWiIvxL9", "https://vip03.edgenovaaff.cc/#/register?code=WWiIvxL9", "https://vip01.edgenovaaff.cc/#/register?code=WWiIvxL9"] },
     { "id": "src-jilianyun-aff", "label": "极连云官方注册入口", "type": "official_referral", "url": "https://vipmjj01.jlyvipaff.com/#/?code=Uc4Y2yl5" },
     { "id": "src-guangnianti-aff", "label": "光年梯官方注册入口", "type": "official_referral", "url": "https://gnt001.gntvipaff.cc/#/?code=MGibKzrz" },
     { "id": "src-sujie-aff", "label": "速界官方注册入口", "type": "official_referral", "url": "https://wudaogang.speedworldaff.com/#/register?code=HOJbbjuY" },

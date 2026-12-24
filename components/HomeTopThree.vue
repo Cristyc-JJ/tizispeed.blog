@@ -2,6 +2,7 @@
 import { computed } from 'vue'
 import brandsData from '../data/brands.json'
 import plansData from '../data/plans.json'
+import { setRandomAffiliateHref } from '../utils/affiliate'
 
 const topThree = computed(() => brandsData.brands.slice(0, 3))
 
@@ -49,6 +50,8 @@ const getAnnualDisplay = (id: string) => {
                 target="_blank"
                 rel="sponsored nofollow noopener noreferrer"
                 class="fj-btn fj-btn--primary fj-btn--sm"
+                @pointerdown="setRandomAffiliateHref($event, b)"
+                @click="setRandomAffiliateHref($event, b)"
               >
                 官方注册
               </a>

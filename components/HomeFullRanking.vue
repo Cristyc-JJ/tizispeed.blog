@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { computed, ref } from 'vue'
 import brandsData from '../data/brands.json'
+import { setRandomAffiliateHref } from '../utils/affiliate'
 
 withDefaults(defineProps<{
   showSectionWrap?: boolean
@@ -70,6 +71,8 @@ const list = computed(() => {
                     target="_blank"
                     rel="sponsored nofollow noopener noreferrer"
                     class="fj-btn fj-btn--primary fj-btn--sm"
+                    @pointerdown="setRandomAffiliateHref($event, b)"
+                    @click="setRandomAffiliateHref($event, b)"
                   >
                     官网
                   </a>

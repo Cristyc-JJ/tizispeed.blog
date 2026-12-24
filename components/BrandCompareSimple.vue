@@ -2,6 +2,7 @@
 import { computed, ref } from 'vue'
 import brandsData from '../data/brands.json'
 import plansData from '../data/plans.json'
+import { setRandomAffiliateHref } from '../utils/affiliate'
 
 const idA = ref('edgenova')
 const idB = ref('jilianyun')
@@ -61,7 +62,7 @@ const getCycle = (id: string) => plansData.plans.find((p) => p.brandId === id)?.
           <tr>
             <th>官方入口</th>
             <td v-for="b in picked" :key="`lk-${b.id}`">
-              <a :href="b.affiliateUrl" target="_blank" rel="sponsored nofollow noopener noreferrer" class="fj-btn fj-btn--primary fj-btn--sm">前往注册</a>
+              <a :href="b.affiliateUrl" target="_blank" rel="sponsored nofollow noopener noreferrer" class="fj-btn fj-btn--primary fj-btn--sm" @pointerdown="setRandomAffiliateHref($event, b)" @click="setRandomAffiliateHref($event, b)">前往注册</a>
             </td>
           </tr>
         </tbody>

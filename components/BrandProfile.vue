@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { computed } from 'vue'
 import brandsData from '../data/brands.json'
+import { setRandomAffiliateHref } from '../utils/affiliate'
 
 const props = defineProps<{
   brandId: string
@@ -31,6 +32,8 @@ const brand = computed(() => brandsData.brands.find((b) => b.id === props.brandI
         target="_blank"
         rel="sponsored nofollow noopener noreferrer"
         class="fj-btn fj-btn--primary"
+        @pointerdown="setRandomAffiliateHref($event, brand)"
+        @click="setRandomAffiliateHref($event, brand)"
       >
         前往 {{ brand.name }} 官方注册
       </a>
