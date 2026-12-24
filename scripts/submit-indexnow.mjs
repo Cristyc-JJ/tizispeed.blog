@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const HOST = 'tizispeed.blog';
-const KEY = 'e0f81ed6d5d3431db4e01bb8ae986513';
+const KEY = 'e2659da6a37b4a4cb325f2893c00895b';
 const KEY_URL = `https://${HOST}/${KEY}.txt`;
 const SITEMAP_PATH = path.join(process.cwd(), 'docs', 'public', 'sitemap.xml');
 
